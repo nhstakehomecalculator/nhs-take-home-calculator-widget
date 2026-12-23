@@ -1,0 +1,10 @@
+{
+  "name": "nhs-take-home-calculator-widget",
+  "version": "1.0.0",
+  "description": "Embeddable NHS Agenda for Change take-home pay calculator widget for 2026/27, by nhstakehomecalculator.co.uk",
+  "main": "src/calculator.js",
+  "scripts": { "test": "node test.js" },
+  "homepage": "https://nhstakehomecalculator.co.uk/",
+  "license": "MIT",
+  "keywords": ["nhs", "agenda-for-change", "take-home-pay", "calculator", "widget"]
+}
